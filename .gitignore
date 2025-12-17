@@ -1,0 +1,55 @@
+# Compiled files
+*.o
+*.obj
+*.exe
+*.out
+*.bin
+
+# Simulation files
+*.vcd
+*.wlf
+*.log
+*.fsdb
+*.shm
+*.trn
+
+# Synthesis outputs
+*.ngc
+*.edf
+*.sdf
+*.dcp
+
+# Vivado files
+*.jou
+*.str
+*.cache/
+*.hw/
+*.ip_user_files/
+*.runs/
+*.sim/
+*.xpr.user
+
+# ModelSim/QuestaSim
+work/
+transcript
+vsim.wlf
+*.mti
+
+# Temporary files
+*~
+*.swp
+*.swo
+*.bak
+*.tmp
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+*.sublime-*
+
+# Build directories
+build/
+output/
+temp/
